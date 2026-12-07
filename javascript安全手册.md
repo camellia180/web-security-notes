@@ -1043,4 +1043,3 @@ innerHTML 塞的 <script> 不执行 → 用 onerror / onload
 
 ---
 
-*配套靶场：xss.html（L1 标签之间 → L2 属性内 → L3 hash → L4 存储型）。*
